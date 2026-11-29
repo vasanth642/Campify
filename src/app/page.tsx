@@ -241,7 +241,7 @@ const howItWorksSteps = [
   {
     id: "03",
     title: "Build verified campus rep",
-    subtitle: "Help peers with study material, campus queries, and project teams to earn karma and unlock elite contributor status.",
+    subtitle: "Help peers with study material, campus queries, and project teams to earn reps and unlock elite contributor status.",
     badge: "Community Credibility",
   },
 ];
@@ -987,13 +987,13 @@ export default function HomePage() {
                       </div>
                       <div>
                         <h4 className="text-sm font-semibold text-white">Verified Peer Reputation</h4>
-                        <p className="text-xs text-zinc-500">Earned karma and recognition</p>
+                        <p className="text-xs text-zinc-500">Earned reps and tier recognition</p>
                       </div>
                     </div>
                     <div className="rounded-xl border border-white/[0.08] bg-zinc-950/80 p-4 space-y-3">
                       <div className="flex items-center justify-between">
                         <span className="text-xs text-zinc-400">Total Upvotes Received</span>
-                        <span className="text-sm font-mono font-bold text-amber-300">+280 Karma</span>
+                        <span className="text-sm font-mono font-bold text-amber-300">+280 Reps</span>
                       </div>
                       <div className="w-full bg-zinc-800 h-2 rounded-full overflow-hidden">
                         <div className="bg-gradient-to-r from-amber-400 to-violet-400 h-full w-3/4 rounded-full" />
